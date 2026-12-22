@@ -62,7 +62,7 @@ and Russian-speaking clients without two separate builds.
 ## 📁 Project Structure
 
 ```
-Presentation/
+uae-ellington-beach-house/
 ├── ELLINGTON BEACH HOUSE/         # The presentation itself
 │   ├── assets/
 │   │   ├── icons/                 # SVG icon set (bath, bed, beach, palm…)
@@ -101,8 +101,8 @@ Presentation/
 **1. Clone the repo**
 
 ```bash
-git clone https://github.com/KausarShangareeva/Presentation.git
-cd Presentation/"ELLINGTON BEACH HOUSE"
+git clone https://github.com/KausarShangareeva/uae-ellington-beach-house.git
+cd uae-ellington-beach-house/"ELLINGTON BEACH HOUSE"
 ```
 
 **2. Install dependencies**
